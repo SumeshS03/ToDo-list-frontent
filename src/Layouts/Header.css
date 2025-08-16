@@ -1,0 +1,33 @@
+.header {
+    display: flex;
+    justify-content: space-between; /* Logo on left, icon on right */
+    align-items: center;
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364); /* Cool gradient */
+    color: white;
+    padding: 12px 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  .logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .logo:hover {
+    color: #ffe600; /* Yellow on hover */
+  }
+  
+  .profile-icon {
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .profile-icon:hover {
+    transform: scale(1.1); /* Slight zoom on hover */
+  }
+  

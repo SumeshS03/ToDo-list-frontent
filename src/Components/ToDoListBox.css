@@ -1,0 +1,13 @@
+.todobody{
+background: linear-gradient(90deg, #315362, #3b6471, #3a6375);; 
+color: #2c2c2c;
+ height: 100vh;
+}
+.logo-body{
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    align-items: center;
+    gap: 8px;
+}
